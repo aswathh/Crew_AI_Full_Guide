@@ -36,11 +36,9 @@ This guide covers both, starting from zero.
 
 ---
 
-## 1. Why CrewAI
+## 1. CrewAI
 
-Think of CrewAI as a way to build a virtual company instead of writing one giant prompt. You hire "employees" (agents), give each one a job description (role, goal, backstory), hand them a task with a clear deliverable, and put them in a crew that runs the work in a defined order.
-
-Compared to graph-based frameworks like LangGraph, CrewAI trades some low-level control for speed of development. You do not need to model state machines or directed graphs to get a working multi-agent system. For workflows that map naturally to a small team of roles (research, write, review, for example), CrewAI gets you to a working prototype the fastest.
+CrewAI is a multi-agent orchestration framework where multiple AI agents work together like a team — each agent has a specific role, goal, and tools. Unlike LangGraph where you manually define the flow, CrewAI agents autonomously collaborate, delegate tasks, and produce a final output — like a real company team.
 
 Two mental models to keep side by side:
 
